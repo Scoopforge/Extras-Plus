@@ -96,6 +96,7 @@ scoop config aria2-min-split-size 4M
 |     [hermes-one](https://github.com/fathah/hermes-desktop)      |       ✓       |                                |
 |        [next-ai-drawio](https://next-ai-drawio.jiang.jp)        |       ✓       |                                |
 |                 [notegen](https://notegen.top)                  |       ✓       |                                |
+|      [ohmygame](https://github.com/WhiteTowerAI/ohmygame)       |       ✓       |                                |
 |      [open-design](https://github.com/nexu-io/open-design)      |       ✓       |                                |
 |           [opencreator](https://www.open-creator.ai)            |       ✓       |                                |
 |                  [unsloth](https://unsloth.ai)                  |       ✓       | First run downloads several GB |
