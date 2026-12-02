@@ -83,8 +83,8 @@ scoop config aria2-min-split-size 4M
 
 ### AI Specific
 
-|                               App                               | Auto-Update ? | Note                           |
-| :-------------------------------------------------------------: | :-----------: | ------------------------------ |
+|                               App                               | Auto-Update ? |              Note              |
+| :-------------------------------------------------------------: | :-----------: | :----------------------------: |
 |          [aionui](https://github.com/iOfficeAI/AionUi)          |       ✓       |                                |
 |                [buzz](https://buzzcaptions.com)                 |       ✓       |                                |
 |               [claude-desktop](https://claude.ai)               |       ✓       |                                |
@@ -106,8 +106,8 @@ scoop config aria2-min-split-size 4M
 
 ### General Use
 
-|                            App                            | Auto-Update ? | Note           |
-| :-------------------------------------------------------: | :-----------: | -------------- |
+|                            App                            | Auto-Update ? |      Note      |
+| :-------------------------------------------------------: | :-----------: | :------------: |
 |          [affinity](https://www.affinity.studio)          |       ✓       |                |
 |     [alexandria](https://github.com/btpf/Alexandria)      |       ✓       |                |
 |           [bitcomet](https://www.bitcomet.com)            |       ✓       |                |
@@ -116,7 +116,7 @@ scoop config aria2-min-split-size 4M
 |    [dorion](https://spikehd.github.io/projects/dorion)    |       ✓       |                |
 |     [ecopaste](https://github.com/ayangweb/EcoPaste)      |       ✓       | Needs WebView2 |
 |          [elyoffice](https://office.elygpui.com)          |       ✓       |                |
-| [filecentipede](https://github.com/filecxx/FileCentipede) |       ✓       | by @CronusLM   |
+| [filecentipede](https://github.com/filecxx/FileCentipede) |       ✓       |  by @CronusLM  |
 | [flying-carpet](https://github.com/spieglt/FlyingCarpet)  |       ✓       |                |
 |          [isobuster](https://www.isobuster.com)           |       ✓       |                |
 |          [kindle](https://amazon.com/kindleapps)          |       ✓       |                |
@@ -135,13 +135,13 @@ scoop config aria2-min-split-size 4M
 
 ### Academic Tools
 
-|                                  App                                   | Auto-Update ? | Note           |
-| :--------------------------------------------------------------------: | :-----------: | -------------- |
+|                                  App                                   | Auto-Update ? |      Note      |
+| :--------------------------------------------------------------------: | :-----------: | :------------: |
 |                   [cytoscape](https://cytoscape.org)                   |       ✓       |                |
 | [jupyterlab-desktop](https://github.com/jupyterlab/jupyterlab-desktop) |       ✓       |                |
 |                       [mogan](https://mogan.app)                       |       ✓       |                |
 |            [netlogo](https://ccl.northwestern.edu/netlogo)             |       ✓       |                |
-|            [scihubeva](https://github.com/leovan/SciHubEVA)            |       ✓       | by @leovan     |
+|            [scihubeva](https://github.com/leovan/SciHubEVA)            |       ✓       |   by @leovan   |
 |          [separatrix](https://github.com/uncrayon/separatrix)          |       ✓       | Needs WebView2 |
 |                   [texlive](https://tug.org/texlive)                   |       ✓       |                |
 |                   [tylina](https://tylina.github.io)                   |       ✓       |                |
@@ -151,7 +151,7 @@ scoop config aria2-min-split-size 4M
 ### Development Tools
 
 |                                     App                                      | Auto-Update ? | Note |
-| :--------------------------------------------------------------------------: | :-----------: | ---- |
+| :--------------------------------------------------------------------------: | :-----------: | :--: |
 |                         [dbgate](https://dbgate.org)                         |       ✓       |      |
 |                      [doxygen-gui](https://doxygen.nl)                       |       ✓       |      |
 | [navicat-premium-lite](https://navicat.com/en/products/navicat-premium-lite) |       ✓       |      |
@@ -159,7 +159,7 @@ scoop config aria2-min-split-size 4M
 ### Win-Only
 
 |                                    App                                     | Auto-Update ? | Note |
-| :------------------------------------------------------------------------: | :-----------: | ---- |
+| :------------------------------------------------------------------------: | :-----------: | :--: |
 |               [catime](https://github.com/vladelaina/Catime)               |       ✓       |      |
 |     [configure-defender](https://github.com/AndyFul/ConfigureDefender)     |       ✓       |      |
 | [defender-remover](https://github.com/ionuttbara/windows-defender-remover) |       ✓       |      |
