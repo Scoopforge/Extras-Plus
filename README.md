@@ -128,6 +128,7 @@ scoop config aria2-min-split-size 4M
 |               [p2p-kiwi](https://p2p.kiwi)                |       ✓       |                |
 |           [pastemd](https://pastemd.richqaq.cn)           |       ✓       | Bundles Pandoc |
 |          [pdf4qt](https://jakubmelka.github.io)           |       ✓       |                |
+|    [rustcord](https://github.com/VRonGitHub/RustCord)     |       ✓       |                |
 |          [stirlingpdf](https://stirlingpdf.com)           |       ✓       |                |
 |             [veracrypt](https://veracrypt.fr)             |       ✓       |                |
 |          [voov-meeting](https://voovmeeting.com)          |       ✓       |                |
