@@ -132,6 +132,7 @@ scoop config aria2-min-split-size 4M
 |          [stirlingpdf](https://stirlingpdf.com)           |       ✓       |                |
 |             [veracrypt](https://veracrypt.fr)             |       ✓       |                |
 |          [voov-meeting](https://voovmeeting.com)          |       ✓       |                |
+|       [wordgit](https://github.com/QTH1225/WordGit)       |       ✓       |                |
 |         [ytdownloader](https://ytdn.netlify.app)          |       ✓       |                |
 
 ### Academic Tools
