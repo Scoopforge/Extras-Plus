@@ -140,6 +140,7 @@ scoop config aria2-min-split-size 4M
 |                                  App                                   | Auto-Update ? |      Note      |
 | :--------------------------------------------------------------------: | :-----------: | :------------: |
 |                   [cytoscape](https://cytoscape.org)                   |       ✓       |                |
+|          [geosketch](https://github.com/Allen-Lofy/GeoSketch)          |       ✓       |                |
 | [jupyterlab-desktop](https://github.com/jupyterlab/jupyterlab-desktop) |       ✓       |                |
 |                       [mogan](https://mogan.app)                       |       ✓       |                |
 |            [netlogo](https://ccl.northwestern.edu/netlogo)             |       ✓       |                |
