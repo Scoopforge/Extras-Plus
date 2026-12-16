@@ -1,12 +1,12 @@
 {
-    "version": "0.19.6",
+    "version": "0.41.0",
     "description": "A Cross-Platform Application Bridging the Gap Between Recording and Writing with LLM",
     "homepage": "https://notegen.top/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.19.6/NoteGen_0.19.6_x64-setup.exe#/dl.7z",
-            "hash": "3b250616c7558065a55665eb711b9933287fe929b86b097bc87225924e7c5e2b"
+            "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.41.0/NoteGen_0.41.0_x64-setup.exe#/dl.7z",
+            "hash": "0549b62bca856df38914206d59c6457b93f228b041ee3715ef3d2e336431c822"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninst*\" -Force -Recurse",
@@ -17,7 +17,9 @@
         ]
     ],
     "checkver": {
-        "github": "https://github.com/codexu/note-gen"
+        "url": "https://api.github.com/repos/codexu/note-gen/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "note-gen-v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {

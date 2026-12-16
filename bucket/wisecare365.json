@@ -1,10 +1,10 @@
 {
-    "version": "8.0.2.731",
+    "version": "8.0.8.736",
     "description": "Free Windows PC Cleaner and Speed up Tool",
     "homepage": "https://wisecleaner.com/wise-care-365.html",
     "license": "Freeware",
-    "url": "https://downloads.wisecleaner.com/soft/WiseCare365_8.0.2.731.exe",
-    "hash": "31cb1ed080461eca8576a6b16db46201ad8793de9f50812fa69f0544987bd1aa",
+    "url": "https://downloads.wisecleaner.com/soft/WiseCare365_8.0.8.736.exe",
+    "hash": "2ca2d0a0b864fba9bcac79e3f8e187dab6ccc090621ff03a5790f3942c38ff22",
     "innosetup": true,
     "installer": {
         "script": [

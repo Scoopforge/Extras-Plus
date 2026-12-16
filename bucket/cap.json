@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0",
+    "version": "0.7.1",
     "description": "Cap is an open-source, high-performance screen and video recording application",
     "homepage": "https://cap.so/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": "https://cap.so/download/windows#/dl.exe",
-            "hash": "f62b5d70fc3a258b327ac4b366eccf5f689ebb13ae2f1311fd5fab83b2790d9b"
+            "hash": "77f0b5de95efb23d38b27453eb356172469c601aad5d7fa7b9e05cf94813b818"
         }
     },
     "installer": {

@@ -1,12 +1,12 @@
 {
-    "version": "0.24.0",
+    "version": "0.49.0",
     "description": "The most powerful and modular stable diffusion GUI, api and backend",
-    "homepage": "https://github.com/comfyanonymous/ComfyUI",
+    "homepage": "https://github.com/Comfy-Org/ComfyUI",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/comfyanonymous/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z",
-            "hash": "d34d8b447197545e30c21ae1b58e7e47800188cabae764939ab7ab483a87227a"
+            "url": "https://github.com/Comfy-Org/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z",
+            "hash": "e9b0c0ca2cb171082f814489e106e377aaa20034aa3a9acb3ffd32667e95405d"
         }
     },
     "extract_dir": "ComfyUI_windows_portable",
@@ -43,7 +43,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/comfyanonymous/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z"
+                "url": "https://github.com/Comfy-Org/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z"
             }
         }
     }
