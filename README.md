@@ -112,6 +112,8 @@ scoop config aria2-min-split-size 4M
 |     [alexandria](https://github.com/btpf/Alexandria)      |       ✓       |                |
 |           [bitcomet](https://www.bitcomet.com)            |       ✓       |                |
 |                   [cap](https://cap.so)                   |       ✓       |                |
+|       [clouck](https://github.com/HHSTU-IST/clouck)       |       ✓       |                |
+|      [cotcher](https://github.com/ivaquero/cotcher)       |       ✓       |                |
 |        [dingtalk-en](https://www.dingtalk.com/en)         |       ✓       |                |
 |    [dorion](https://spikehd.github.io/projects/dorion)    |       ✓       |                |
 |     [ecopaste](https://github.com/ayangweb/EcoPaste)      |       ✓       | Needs WebView2 |
