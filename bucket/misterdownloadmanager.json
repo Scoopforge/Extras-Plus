@@ -5,19 +5,19 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable.zip",
-            "hash": "dc854808602f54776d2e479b3093751d79c81e573283c25b8fe61a342fad854c",
-            "extract_dir": "MisterDownloadManager-0.6.0-portable"
+            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-x64.zip",
+            "hash": "b3b95f18c18631f77d4a358eee6fbb61e39232d12221ea840576a3794605926e",
+            "extract_dir": "MisterDownloadManager-0.6.0-x64"
         },
         "32bit": {
-            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable-x86.zip",
-            "hash": "62b82323e69efa01750d9dfc42f6fa8cebcfeeff6fd9e8437a27c763cf27dfe3",
-            "extract_dir": "MisterDownloadManager-0.6.0-portable"
+            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-x86.zip",
+            "hash": "40c1fac8f3f17f0c9751a523e38e81b430e1df41eb4810d921289af23c18bfe0",
+            "extract_dir": "MisterDownloadManager-0.6.0-x86"
         },
         "arm64": {
-            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable-arm64.zip",
-            "hash": "fd727f299ee0d7d197f69cd0c32fce3bbc3c5239e45b863a1a1dbbdbcdb82cc9",
-            "extract_dir": "MisterDownloadManager-0.6.0-portable"
+            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-arm64.zip",
+            "hash": "01f82fe1beaa7778e6abc3c83c0480785224c652961ee85c69171548e699f4c4",
+            "extract_dir": "MisterDownloadManager-0.6.0-arm64"
         }
     },
     "shortcuts": [
@@ -26,35 +26,50 @@
             "Mister Download Manager"
         ]
     ],
-    "persist": "data",
+    "installer": {
+        "script": [
+            "New-Item -ItemType Directory -Path \"$persist_dir\\data\" -Force | Out-Null",
+            "New-Item -ItemType Junction -Path \"$env:APPDATA\\misterdownloadmanager\" -Target \"$persist_dir\\data\" -Force | Out-Null",
+            "& \"$dir\\misterdownloadmanager-nmhost.exe\" --register $(if ($global) { '--all-users' })",
+            "if ($LASTEXITCODE -ne 0) { throw \"Browser integration registration failed ($LASTEXITCODE)\" }"
+        ]
+    },
+    "pre_uninstall": [
+        "& \"$dir\\misterdownloadmanager-nmhost.exe\" --unregister $(if ($global) { '--all-users' })",
+        "Remove-Item \"$env:APPDATA\\misterdownloadmanager\" -Recurse -Force -ErrorAction SilentlyContinue"
+    ],
+    "notes": [
+        "User data is stored in persist\\data and linked to %APPDATA%\\misterdownloadmanager.",
+        "Restart your browser after installation. Enable Options > General > Use advanced browser integration in MDM."
+    ],
     "checkver": {
         "github": "https://github.com/anefzaoui/misterdownloadmanager"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-portable.zip",
+                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-x64.zip",
                 "hash": {
                     "url": "$baseurl/SHA256SUMS.txt",
-                    "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-portable\\.zip"
+                    "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-x64\\.zip"
                 },
-                "extract_dir": "MisterDownloadManager-$version-portable"
+                "extract_dir": "MisterDownloadManager-$version-x64"
             },
             "32bit": {
-                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-portable-x86.zip",
+                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-x86.zip",
                 "hash": {
                     "url": "$baseurl/SHA256SUMS.txt",
-                    "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-portable-x86\\.zip"
+                    "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-x86\\.zip"
                 },
-                "extract_dir": "MisterDownloadManager-$version-portable"
+                "extract_dir": "MisterDownloadManager-$version-x86"
             },
             "arm64": {
-                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-portable-arm64.zip",
+                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-arm64.zip",
                 "hash": {
                     "url": "$baseurl/SHA256SUMS.txt",
-                    "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-portable-arm64\\.zip"
+                    "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-arm64\\.zip"
                 },
-                "extract_dir": "MisterDownloadManager-$version-portable"
+                "extract_dir": "MisterDownloadManager-$version-arm64"
             }
         }
     }
