@@ -24,7 +24,9 @@
         ]
     ],
     "persist": "data",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/anefzaoui/misterdownloadmanager"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
