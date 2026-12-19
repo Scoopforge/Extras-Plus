@@ -94,6 +94,7 @@ scoop config aria2-min-split-size 4M
 |        [dsh-official](https://www.deepseek.com/harness)         |       ✓       |                                |
 |                [genoffice](https://genoffice.ai)                |       ✓       |                                |
 |     [hermes-one](https://github.com/fathah/hermes-desktop)      |       ✓       |                                |
+|        [hyperframes-studio](https://hyperframes.studio/)        |       ✓       |                                |
 |        [next-ai-drawio](https://next-ai-drawio.jiang.jp)        |       ✓       |                                |
 |                 [notegen](https://notegen.top)                  |       ✓       |                                |
 |      [ohmygame](https://github.com/WhiteTowerAI/ohmygame)       |       ✓       |                                |
