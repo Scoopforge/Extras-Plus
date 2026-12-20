@@ -121,10 +121,13 @@ scoop config aria2-min-split-size 4M
 |          [elyoffice](https://office.elygpui.com)          |       ✓       |                |
 | [filecentipede](https://github.com/filecxx/FileCentipede) |       ✓       |  by @CronusLM  |
 | [flying-carpet](https://github.com/spieglt/FlyingCarpet)  |       ✓       |                |
+|       [iloader](https://github.com/nab138/iloader)        |       ✓       |                |
 |          [isobuster](https://www.isobuster.com)           |       ✓       |                |
 |          [kindle](https://amazon.com/kindleapps)          |       ✓       |                |
+|         [klakk](https://tryklakk.com/en/windows/)         |       ✓       |                |
 |           [landrop-latest](https://landrop.app)           |       ✓       |                |
 |          [linkandroid](https://linkandroid.com)           |       ✓       |                |
+| [mdm](https://github.com/anefzaoui/misterdownloadmanager) |       ✓       |                |
 |               [mineru](https://mineru.net)                |       ✓       |                |
 |      [musicat](https://github.com/basharovV/musicat)      |       ✓       |                |
 |       [normcap](https://github.com/dynobo/normcap)        |       ✓       |                |
@@ -172,5 +175,6 @@ scoop config aria2-min-split-size 4M
 |               [fancywm](https://github.com/FancyWM/fancywm)                |       ✓       |      |
 |                [file-converter](https://file-converter.org)                |       ✓       |      |
 |       [watt-toolkit](https://github.com/BeyondDimension/SteamTools)        |       ✓       |      |
+|          [win11debloat](https://github.com/Raphire/Win11Debloat)           |       ✓       |      |
 |                      [winhance](https://winhance.net)                      |       ✓       |      |
 |         [wisecare365](https://wisecleaner.com/wise-care-365.html)          |       ✓       |      |
