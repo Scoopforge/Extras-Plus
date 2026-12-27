@@ -24,15 +24,13 @@
     ],
     "shortcuts": [
         [
-            "run_cpu.bat",
-            "ComfyUI CPU"
-        ],
-        [
             "run_nvidia_gpu.bat",
             "ComfyUI Nvidia"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/Comfy-Org/ComfyUI"
+    },
     "persist": [
         "ComfyUI/models",
         "ComfyUI/user",
