@@ -9,7 +9,7 @@
             "hash": "1b494b6f83505d8db8cf8f5fbf6baf96bc9f62b285340577e02498e78f07ce57"
         }
     },
-    "depends": "scoopforge/comfyui",
+    "depends": "extras/comfyui",
     "installer": {
         "script": [
             "$ComfyUIDir = \"$(appdir ComfyUI)\"",
