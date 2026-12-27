@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Comfy-Org/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z",
-            "hash": "6cc1f0d07416a35eb37c9dd565240995314c3721f65c72c1b86969b9d8bfe155"
+            "hash": "ee186ed7678eba4ce4afde6c1d4c0ff8eff708043fa7bf926c2bdb28e7b59f1d"
         }
     },
     "extract_dir": "ComfyUI_windows_portable",
