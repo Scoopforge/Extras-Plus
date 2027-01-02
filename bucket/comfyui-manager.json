@@ -1,19 +1,20 @@
 {
-    "version": "2027.01.02.060742",
+    "version": "2027.01.02.144251",
     "description": "Extension designed to enhance the usability of ComfyUI",
     "homepage": "https://github.com/Comfy-Org/ComfyUI-Manager",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Comfy-Org/ComfyUI-Manager/archive/refs/heads/main.zip",
-            "hash": "af852695f9cd1ae99011850190e72fe347f5a27342d23f2daf0cffdc492a241f",
+            "url": "https://github.com/Comfy-Org/ComfyUI-Manager/archive/7555cdb0a179bb25e6ba955175fad56c9d6986b3.zip",
+            "hash": "b092fb8c48eb9d656183e61f2d6e984be1ab5869ef6107a83614790ab0cbb710",
             "installer": {
                 "script": [
                     "$NodeDir = \"$(appdir ComfyUI)/current/ComfyUI/custom_nodes/ComfyUI-Manager\"",
                     "Remove-Item $NodeDir -Recurse -Force -ErrorAction Ignore",
                     "Copy-Item $original_dir $NodeDir -Recurse -Force"
                 ]
-            }
+            },
+            "extract_dir": "ComfyUI-Manager-7555cdb0a179bb25e6ba955175fad56c9d6986b3"
         }
     },
     "depends": "extras-plus/comfyui",
@@ -23,16 +24,17 @@
             "if (Test-Path $NodeDir) { Remove-Item $NodeDir -Recurse -Force }"
         ]
     },
-    "extract_dir": "ComfyUI-Manager-main",
     "checkver": {
         "url": "https://api.github.com/repos/Comfy-Org/ComfyUI-Manager/commits/main",
-        "jsonpath": "$.commit.committer.date",
-        "regex": "(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2})T(?<hour>\\d{2}):(?<min>\\d{2}):(?<sec>\\d{2})Z",
+        "regex": "\"sha\":\"(?<sha>[0-9a-f]{40})\"[\\s\\S]*?\"committer\":\\{[^}]*?\"date\":\"(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2})T(?<hour>\\d{2}):(?<min>\\d{2}):(?<sec>\\d{2})Z\"",
         "replace": "${year}.${month}.${day}.${hour}${min}${sec}"
     },
     "autoupdate": {
-        "64bit": {
-            "url": "https://github.com/Comfy-Org/ComfyUI-Manager/archive/refs/heads/main.zip"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Comfy-Org/ComfyUI-Manager/archive/$matchSha.zip",
+                "extract_dir": "ComfyUI-Manager-$matchSha"
+            }
         }
     }
 }
